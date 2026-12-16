@@ -1,0 +1,13 @@
+streamlit
+python-dotenv
+pdfplumber
+python-docx
+
+langchain-community
+langchain-core
+langchain-text-splitters
+chromadb
+sentence-transformers
+torch
+
+groq
